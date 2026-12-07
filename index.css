@@ -1,3 +1,81 @@
 body{
-    color: red;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+
+
+}
+
+.main_container{
+    padding: 20px;
+}
+
+.navbar_container {
+    display: flex;
+    flex-direction:row ;
+    justify-content: space-between;
+    text-decoration: none;
+    background-color: #FFFFFF;
+    margin-top: 25px;
+
+}
+.logo_container{
+    width: 25%;
+    margin-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 50px;
+}
+.link_container{
+    display: inherit;
+    flex: 0.5;
+    justify-content: space-between;
+    padding-top: 5px;
+
+}
+
+.link_container a {
+    text-decoration: none;
+    color: #000;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+}
+.search_container{
+    width: 50px;
+    height: 20px;
+}
+.herro_container{
+    background-image: url("images/background.png");
+    display: flex;
+    justify-content: flex-end;
+    height: 100vh;
+    padding: 5px 5px;
+}
+.all_container {
+    display:flex;
+    flex-direction: column;
+    max-width: 50%;
+    padding: 5px;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin: 50px 100px 0px 0px;
+}
+
+.recipe-container{
+    background-color: #d9ebed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.recipe-container button{
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    width: 93px;
+    height: 26px;
+    background-color: #fff;
+    border: none;
 }
